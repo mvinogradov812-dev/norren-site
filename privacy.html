@@ -4,62 +4,243 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy — Norren</title>
+<meta name="description" content="How Norren handles your data: memories stay on your iPhone, AI questions go through a gateway to Anthropic, no ads and no tracking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1c1c1e; line-height: 1.6; }
-  h1 { font-size: 28px; margin-bottom: 8px; }
-  h2 { font-size: 20px; margin-top: 32px; }
-  h3 { font-size: 17px; margin-top: 24px; }
-  p, li { font-size: 16px; color: #3c3c43; }
-  .muted { color: #8e8e93; font-size: 14px; }
-  a { color: #007aff; }
+  :root{--bg:#0F1419;--card:#1A212B;--ink:#F2EFE9;--ink-dim:#B8BFC9;--ink-mute:#6E7684;--teal:#2DBFA0;--line:#232A35;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+  a{color:var(--teal);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+  header{border-bottom:1px solid var(--line);}
+  .bar{max-width:760px;margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;}
+  .logo{font-family:'Fraunces',serif;font-size:20px;font-weight:500;color:var(--ink);}
+  .logo:hover{text-decoration:none;}
+  .lang{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:3px;}
+  .lang button{background:none;border:none;color:var(--ink-mute);font:600 12.5px 'Inter',sans-serif;padding:6px 14px;border-radius:6px;cursor:pointer;}
+  .lang button.on{background:var(--teal);color:#0A1512;}
+  h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(34px,6vw,48px);line-height:1.1;letter-spacing:-0.01em;margin:56px 0 12px;}
+  .updated{color:var(--ink-mute);font-size:14px;margin-bottom:32px;}
+  .summary{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:12px;padding:22px 26px;margin-bottom:12px;}
+  .summary h2{margin:0 0 10px;font-size:17px;color:var(--teal);}
+  .summary ul{margin:0;padding-left:20px;color:var(--ink-dim);}
+  .summary li{margin:6px 0;}
+  h2{font-family:'Fraunces',serif;font-weight:500;font-size:24px;margin:44px 0 12px;letter-spacing:-0.005em;}
+  p,li{color:var(--ink-dim);}
+  p{margin:0 0 14px;}
+  ul.plain{padding-left:20px;margin:0 0 14px;}
+  ul.plain li{margin:6px 0;}
+  table{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:14.5px;}
+  th,td{text-align:left;padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-dim);}
+  th{color:var(--ink);font-weight:600;}
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 56px;color:var(--ink-mute);font-size:13.5px;}
+  [data-l]{display:none;}
+  body.en [data-l="en"],body.ru [data-l="ru"]{display:block;}
+  body.en span[data-l="en"],body.ru span[data-l="ru"]{display:inline;}
 </style>
 </head>
-<body>
-<h1>Privacy Policy</h1>
-<p class="muted">Last updated: July 20, 2026</p>
-<p>This Privacy Policy describes how Norren ("we", "our", "the app") handles your information when you use our iOS application.</p>
-<h2>1. Information We Collect</h2>
-<p>Norren is a voice-first diary application. We collect and process the following data:</p>
-<ul>
-  <li><strong>Voice recordings:</strong> Audio you record is transcribed to text on your device. We do not store raw audio after transcription.</li>
-  <li><strong>Diary entries:</strong> The text content of your diary entries, including categories, dates, amounts (for financial entries), and any associated metadata.</li>
-  <li><strong>Reminders and health data:</strong> Reminders you set (e.g., vitamin courses), their completion status, and dates.</li>
-  <li><strong>App preferences:</strong> Language, currency, notification settings, appearance mode.</li>
-  <li><strong>Subscription status:</strong> Whether you have an active Norren Premium subscription (managed by Apple).</li>
-</ul>
-<h2>2. Where Your Data Is Stored</h2>
-<p>All your diary entries, reminders, and personal information are stored <strong>locally on your device</strong> using Apple's SwiftData framework. Norren does not maintain its own servers or cloud database for your personal data.</p>
-<p>If you have iCloud sync enabled on your device, your data may be synced via Apple's iCloud service according to Apple's privacy policy.</p>
-<h2>3. Third-Party Services</h2>
-<h3>AI processing (Anthropic)</h3>
-<p>To provide AI-powered insights and answer your questions about your diary, Norren sends a subset of your diary entries to <strong>Anthropic (Claude API)</strong> for processing. Specifically:</p>
-<ul>
-  <li>When you ask the AI assistant a question, recent diary entries and reminders are sent to Anthropic to generate a response.</li>
-  <li>When weekly insights are generated, a sample of your recent entries is sent to Anthropic.</li>
-  <li>Anthropic processes this data per its own privacy policy and data usage terms.</li>
-</ul>
-<h3>Anonymous usage analytics (TelemetryDeck)</h3>
-<p>Norren uses <strong>TelemetryDeck</strong>, a privacy-focused, GDPR-compliant analytics service based in the EU, to understand how the app is used. Only anonymous technical signals are collected — for example, that a recording was made or a screen was opened. The content of your recordings, entries, and questions is never included in analytics, and analytics data cannot be linked to your identity.</p>
-<p>We do not share your data with any other third parties.</p>
-<h2>4. What We Do Not Do</h2>
-<ul>
-  <li>We do not display advertisements.</li>
-  <li>We do not sell your data to anyone.</li>
-  <li>We do not track you across other apps or websites, and we do not use advertising or tracking networks.</li>
-  <li>We do not require an account or sign-in to use the app.</li>
-</ul>
-<h2>5. Your Rights</h2>
-<p>You have the right to:</p>
-<ul>
-  <li>Access, edit, or delete any diary entry within the app at any time.</li>
-  <li>Delete the app and all associated local data by uninstalling Norren from your device.</li>
-  <li>Manage or cancel your Premium subscription through Apple's Subscription settings.</li>
-</ul>
-<h2>6. Children's Privacy</h2>
-<p>Norren is not directed to children under 13. We do not knowingly collect data from children.</p>
-<h2>7. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Significant changes will be communicated through the app.</p>
-<h2>8. Contact</h2>
-<p>For privacy-related questions, contact us at <a href="mailto:support@norren.app">support@norren.app</a>.</p>
+<body class="en">
+
+<header>
+  <div class="bar">
+    <a class="logo" href="/">Norren</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-en" class="on" type="button">EN</button>
+      <button id="btn-ru" type="button">RU</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===================== ENGLISH ===================== -->
+<div data-l="en">
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 17 December 2026</p>
+
+  <div class="summary">
+    <h2>In short</h2>
+    <ul>
+      <li>No account, no sign-up. Your memories are stored on your iPhone.</li>
+      <li>We never receive your voice recordings.</li>
+      <li>When you use AI features, the text needed to answer is sent through our gateway to Anthropic (United States). It is deleted there within 30 days and is not used to train its models.</li>
+      <li>We collect anonymous usage statistics. No ads, no tracking across apps, no selling of data.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who is responsible</h2>
+  <p>Norren is operated by <b>TST Management Oy Ltd</b> (Business ID 2723375-2), Vuorikatu 16 A 10, 00100 Helsinki, Finland ("we", "us"). We are the controller of the personal data described in this policy. Contact: <a href="mailto:info@norren.app">info@norren.app</a>.</p>
+
+  <h2>2. What stays on your device</h2>
+  <p>Your memories — voice transcripts, notes, categories, amounts, reminders, your conversation history with the assistant and your settings — are stored locally on your iPhone. Norren has no user accounts and we operate no server that stores them. We cannot read, recover or delete them for you.</p>
+  <p>Deleting an entry removes it from the app. Deleting the app removes all of its data from your device. Backups you make yourself (for example iCloud or a computer) may contain app data according to your Apple settings.</p>
+
+  <h2>3. Voice and speech recognition</h2>
+  <p>When you hold the microphone button, the app uses Apple's Speech Recognition framework to turn your speech into text. Depending on your device, language and iOS settings, Apple may process the audio on its servers; Apple's privacy policy applies to that processing. We do not receive, store or forward your audio ourselves. Microphone and speech-recognition access is requested with your permission and can be withdrawn at any time in iOS Settings.</p>
+
+  <h2>4. AI features</h2>
+  <p>When you ask the assistant a question, or use features such as titles, short summaries, insights and reminder names, the app sends the following to our AI gateway and onward to Anthropic PBC, which runs the AI model:</p>
+  <ul class="plain">
+    <li>your question, or the text of the entry being processed;</li>
+    <li>a selection of your saved memories and reminders (the most recent ones), so that the answer can be based on them;</li>
+    <li>the first name and gender you entered in the app, if any, so that the assistant addresses you correctly;</li>
+    <li>the app language and the current date.</li>
+  </ul>
+  <p>We do not send your email address, Apple ID, phone number, contacts, location or audio.</p>
+  <p>Anthropic processes this text on our behalf under its commercial terms. According to those terms, inputs and outputs are automatically deleted within 30 days (longer only where needed to enforce its usage policy or to comply with the law), and are not used to train its models. Anthropic's servers are in the United States; transfers are made under appropriate safeguards such as the EU Standard Contractual Clauses.</p>
+  <p>Your memories can contain sensitive information, for example about health or finances. Text of such memories is sent only when an AI feature needs it to answer you; by using these features you ask us to process it for that purpose. Saving and browsing memories works fully without any AI feature.</p>
+
+  <h2>5. Our AI gateway (Cloudflare)</h2>
+  <p>AI requests pass through a gateway at <b>ai.norren.app</b>, hosted on Cloudflare, Inc. It keeps our Anthropic access key off your device and enforces usage limits. For this purpose it processes your IP address, a random identifier that the app generates on first launch (it is not linked to your Apple ID or your identity), and the time and size of each request.</p>
+  <p>The gateway does not store the content of your requests or of the answers. Usage counters tied to the random identifier and IP address are kept for up to 48 hours. Short-lived technical logs of rejected requests (IP address, random identifier, reason) are kept for security and troubleshooting. Cloudflare may process this data in several countries under appropriate safeguards.</p>
+
+  <h2>6. Analytics</h2>
+  <p>We use TelemetryDeck, a privacy-focused analytics service based in the EU, to count anonymous events such as "app opened", "onboarding completed" or "feature used". These events do not contain the content of your memories, use an anonymous identifier, and are not used for advertising. The app does not use your advertising identifier and does not track you across other companies' apps or websites.</p>
+
+  <h2>7. App configuration</h2>
+  <p>The app occasionally downloads a small configuration file from norren.app (for example, free-usage limits). Like any website, our host sees the IP address of such a request.</p>
+
+  <h2>8. Purchases and notifications</h2>
+  <p>The app is currently free. If we introduce paid subscriptions, payment is handled entirely by Apple and we do not receive your payment details. Reminders are scheduled locally on your device by iOS; we operate no push-notification server.</p>
+
+  <h2>9. Legal bases</h2>
+  <ul class="plain">
+    <li>Providing the app and features you request (GDPR Art. 6(1)(b)).</li>
+    <li>Your consent for microphone and speech-recognition access, and, for any health-related information you choose to include in an AI request, your explicit consent given by using the feature (Art. 6(1)(a), 9(2)(a)).</li>
+    <li>Our legitimate interests in security, abuse prevention, cost control and anonymous product statistics (Art. 6(1)(f)).</li>
+  </ul>
+
+  <h2>10. How long we keep data</h2>
+  <table>
+    <tr><th>Data</th><th>Where</th><th>Retention</th></tr>
+    <tr><td>Your memories, reminders, chats, settings</td><td>Your iPhone</td><td>Until you delete them or the app</td></tr>
+    <tr><td>Text of AI requests and answers</td><td>Anthropic (US)</td><td>Deleted within 30 days (longer only if required by its usage policy enforcement or law)</td></tr>
+    <tr><td>Usage counters (random ID, IP)</td><td>Our gateway</td><td>Up to 48 hours</td></tr>
+    <tr><td>Technical logs of rejected requests</td><td>Our gateway</td><td>Short period, then deleted automatically</td></tr>
+    <tr><td>Anonymous usage events</td><td>TelemetryDeck</td><td>Anonymous, kept in aggregated form</td></tr>
+  </table>
+
+  <h2>11. Your rights</h2>
+  <p>Under the GDPR you have the right of access, rectification, erasure, restriction, portability and objection, and the right to withdraw consent at any time. Because your memories live on your device, you exercise most of these directly in the app. To exercise rights regarding gateway data, email <a href="mailto:info@norren.app">info@norren.app</a>; as the random identifier is not linked to you, we may be unable to identify your data without your help.</p>
+  <p>You may also complain to the supervisory authority: the Office of the Data Protection Ombudsman (Tietosuojavaltuutetun toimisto), Finland — <a href="https://tietosuoja.fi">tietosuoja.fi</a>.</p>
+
+  <h2>12. Children</h2>
+  <p>Norren is not intended for children under 13, and we do not knowingly collect their data.</p>
+
+  <h2>13. Security</h2>
+  <p>All network traffic between the app, our gateway and Anthropic uses encrypted HTTPS connections. Our Anthropic access key is stored only on the server, never inside the app, and requests are rate-limited. No system is perfectly secure, but we work to protect the data that passes through our systems.</p>
+
+  <h2>14. Changes and contact</h2>
+  <p>We may update this policy; the date at the top shows the latest version, and significant changes will be announced in the app or on norren.app. Questions: <a href="mailto:info@norren.app">info@norren.app</a>.</p>
+</div>
+
+<!-- ===================== РУССКИЙ ===================== -->
+<div data-l="ru">
+  <h1>Политика конфиденциальности</h1>
+  <p class="updated">Обновлено: 17 декабря 2026</p>
+
+  <div class="summary">
+    <h2>Коротко</h2>
+    <ul>
+      <li>Нет аккаунта и регистрации. Ваши воспоминания хранятся на вашем iPhone.</li>
+      <li>Мы никогда не получаем ваши голосовые записи.</li>
+      <li>Когда вы пользуетесь функциями ИИ, текст, нужный для ответа, отправляется через наш шлюз в Anthropic (США). Там он удаляется в течение 30 дней и не используется для обучения моделей.</li>
+      <li>Мы собираем анонимную статистику использования. Без рекламы, без отслеживания между приложениями, мы не продаём данные.</li>
+    </ul>
+  </div>
+
+  <h2>1. Кто отвечает за данные</h2>
+  <p>Norren управляется компанией <b>TST Management Oy Ltd</b> (бизнес-идентификатор 2723375-2), Vuorikatu 16 A 10, 00100 Хельсинки, Финляндия («мы»). Мы являемся оператором (контролёром) персональных данных, описанных в этой политике. Контакт: <a href="mailto:info@norren.app">info@norren.app</a>.</p>
+
+  <h2>2. Что остаётся на вашем устройстве</h2>
+  <p>Ваши воспоминания — расшифровки голоса, заметки, категории, суммы, напоминания, история общения с ассистентом и настройки — хранятся локально на вашем iPhone. В Norren нет аккаунтов, и у нас нет сервера, на котором всё это хранится. Мы не можем прочитать, восстановить или удалить эти данные за вас.</p>
+  <p>Удаление записи убирает её из приложения. Удаление приложения удаляет все его данные с устройства. Резервные копии, которые вы создаёте сами (например, iCloud или компьютер), могут содержать данные приложения в соответствии с вашими настройками Apple.</p>
+
+  <h2>3. Голос и распознавание речи</h2>
+  <p>Когда вы удерживаете кнопку микрофона, приложение использует системное распознавание речи Apple (Speech framework), чтобы превратить речь в текст. В зависимости от устройства, языка и настроек iOS, Apple может обрабатывать аудио на своих серверах; на эту обработку распространяется политика конфиденциальности Apple. Мы сами не получаем, не храним и не пересылаем ваше аудио. Доступ к микрофону и распознаванию речи запрашивается с вашего разрешения и может быть отозван в любой момент в настройках iOS.</p>
+
+  <h2>4. Функции ИИ</h2>
+  <p>Когда вы задаёте вопрос ассистенту или используете функции вроде заголовков, коротких резюме, инсайтов и названий напоминаний, приложение отправляет на наш ИИ-шлюз, а оттуда в Anthropic PBC (она запускает модель ИИ), следующее:</p>
+  <ul class="plain">
+    <li>ваш вопрос или текст записи, которая обрабатывается;</li>
+    <li>подборку ваших сохранённых воспоминаний и напоминаний (самых недавних), чтобы ответ опирался на них;</li>
+    <li>имя и пол, если вы указали их в приложении, чтобы ассистент обращался к вам правильно;</li>
+    <li>язык приложения и текущую дату.</li>
+  </ul>
+  <p>Мы не отправляем ваш e-mail, Apple ID, телефон, контакты, геолокацию или аудио.</p>
+  <p>Anthropic обрабатывает этот текст по нашему поручению на условиях своих коммерческих условий. Согласно им входные данные и ответы автоматически удаляются в течение 30 дней (дольше — только если это нужно для соблюдения правил использования или закона) и не используются для обучения моделей. Серверы Anthropic находятся в США; передача данных происходит с использованием надлежащих гарантий, например Стандартных договорных положений ЕС.</p>
+  <p>Ваши воспоминания могут содержать чувствительную информацию, например о здоровье или финансах. Текст таких записей отправляется только тогда, когда функции ИИ нужно ответить вам, и, используя эти функции, вы просите нас обработать его для этой цели. Сохранение и просмотр воспоминаний полностью работают и без функций ИИ.</p>
+
+  <h2>5. Наш ИИ-шлюз (Cloudflare)</h2>
+  <p>Запросы к ИИ проходят через шлюз по адресу <b>ai.norren.app</b>, размещённый на Cloudflare, Inc. Он не даёт ключу доступа к Anthropic оказаться в вашем устройстве и применяет лимиты использования. Для этого он обрабатывает ваш IP-адрес, случайный идентификатор, который приложение создаёт при первом запуске (он не связан с вашим Apple ID и личностью), а также время и размер каждого запроса.</p>
+  <p>Шлюз не сохраняет содержимое ваших запросов и ответов. Счётчики использования, привязанные к случайному идентификатору и IP-адресу, хранятся до 48 часов. Краткосрочные технические журналы отклонённых запросов (IP-адрес, случайный идентификатор, причина) хранятся для безопасности и диагностики. Cloudflare может обрабатывать эти данные в нескольких странах с надлежащими гарантиями.</p>
+
+  <h2>6. Аналитика</h2>
+  <p>Мы используем TelemetryDeck — сервис аналитики, ориентированный на конфиденциальность и расположенный в ЕС, чтобы считать анонимные события, такие как «приложение открыто», «онбординг пройден» или «функция использована». Эти события не содержат текста ваших воспоминаний, используют анонимный идентификатор и не применяются для рекламы. Приложение не использует ваш рекламный идентификатор и не отслеживает вас в приложениях и на сайтах других компаний.</p>
+
+  <h2>7. Конфигурация приложения</h2>
+  <p>Время от времени приложение загружает небольшой файл настроек с norren.app (например, лимиты бесплатного использования). Как и любой сайт, наш хостинг видит IP-адрес такого запроса.</p>
+
+  <h2>8. Покупки и уведомления</h2>
+  <p>Сейчас приложение бесплатное. Если появятся платные подписки, оплату полностью обрабатывает Apple, мы не получаем ваши платёжные данные. Напоминания планируются на вашем устройстве средствами iOS; у нас нет сервера push-уведомлений.</p>
+
+  <h2>9. Правовые основания</h2>
+  <ul class="plain">
+    <li>Предоставление приложения и запрошенных вами функций (GDPR, ст. 6(1)(b)).</li>
+    <li>Ваше согласие на доступ к микрофону и распознаванию речи, а для сведений о здоровье, которые вы решили включить в запрос к ИИ, — ваше явное согласие, выраженное использованием функции (ст. 6(1)(a), 9(2)(a)).</li>
+    <li>Наши законные интересы: безопасность, предотвращение злоупотреблений, контроль расходов и анонимная статистика продукта (ст. 6(1)(f)).</li>
+  </ul>
+
+  <h2>10. Сколько мы храним данные</h2>
+  <table>
+    <tr><th>Данные</th><th>Где</th><th>Срок</th></tr>
+    <tr><td>Ваши воспоминания, напоминания, чаты, настройки</td><td>Ваш iPhone</td><td>Пока вы не удалите их или приложение</td></tr>
+    <tr><td>Текст запросов к ИИ и ответов</td><td>Anthropic (США)</td><td>Удаляются в течение 30 дней (дольше — только по требованию правил использования или закона)</td></tr>
+    <tr><td>Счётчики использования (случайный ID, IP)</td><td>Наш шлюз</td><td>До 48 часов</td></tr>
+    <tr><td>Технические журналы отклонённых запросов</td><td>Наш шлюз</td><td>Короткий срок, затем удаляются автоматически</td></tr>
+    <tr><td>Анонимные события использования</td><td>TelemetryDeck</td><td>Анонимны, хранятся в агрегированном виде</td></tr>
+  </table>
+
+  <h2>11. Ваши права</h2>
+  <p>По GDPR вы имеете право на доступ, исправление, удаление, ограничение обработки, переносимость и возражение, а также право в любой момент отозвать согласие. Так как ваши воспоминания находятся на вашем устройстве, большинство этих прав вы реализуете прямо в приложении. По данным шлюза пишите на <a href="mailto:info@norren.app">info@norren.app</a>; поскольку случайный идентификатор не связан с вами, без вашей помощи мы можем не суметь найти ваши данные.</p>
+  <p>Вы также можете подать жалобу в надзорный орган: Управление уполномоченного по защите данных Финляндии (Tietosuojavaltuutetun toimisto) — <a href="https://tietosuoja.fi">tietosuoja.fi</a>.</p>
+
+  <h2>12. Дети</h2>
+  <p>Norren не предназначен для детей младше 13 лет, и мы сознательно не собираем их данные.</p>
+
+  <h2>13. Безопасность</h2>
+  <p>Весь сетевой трафик между приложением, нашим шлюзом и Anthropic идёт по зашифрованным HTTPS-соединениям. Ключ доступа к Anthropic хранится только на сервере и никогда не находится внутри приложения, а запросы ограничены по частоте. Ни одна система не защищена идеально, но мы работаем над защитой данных, проходящих через наши системы.</p>
+
+  <h2>14. Изменения и контакты</h2>
+  <p>Мы можем обновлять эту политику; дата вверху показывает последнюю версию, о существенных изменениях мы сообщим в приложении или на norren.app. Вопросы: <a href="mailto:info@norren.app">info@norren.app</a>.</p>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Norren, operated by TST Management Oy Ltd · <a href="/terms.html">Terms of Use</a> · <a href="/">norren.app</a></div>
+</footer>
+
+<script>
+  (function () {
+    var b = document.body, en = document.getElementById('btn-en'), ru = document.getElementById('btn-ru');
+    function set(l) {
+      b.className = l;
+      document.documentElement.lang = l;
+      en.className = l === 'en' ? 'on' : '';
+      ru.className = l === 'ru' ? 'on' : '';
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+    en.addEventListener('click', function () { set('en'); history.replaceState(null, '', '#en'); });
+    ru.addEventListener('click', function () { set('ru'); history.replaceState(null, '', '#ru'); });
+    var h = location.hash.replace('#', ''), saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var l = (h === 'ru' || h === 'en') ? h : (saved || ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en'));
+    set(l);
+  })();
+</script>
 </body>
 </html>
